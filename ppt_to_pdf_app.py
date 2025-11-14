@@ -920,7 +920,7 @@ class MainWindow(QMainWindow):
             self.lbl_watermark_path.setText(file)
 
     def select_output_pdf(self):
-        file, _ = QFileDialog.getOpenFileName(self, "设置PDF输出路径", filter="PDF Files (*.pdf)")
+        file, _ = QFileDialog.getSaveFileName(self, "设置PDF输出路径", filter="PDF Files (*.pdf)")
         if file:
             self.lbl_output_path.setText(file)
 
